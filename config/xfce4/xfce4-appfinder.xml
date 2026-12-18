@@ -1,0 +1,15 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-appfinder" version="1.0">
+  <property name="icon-view" type="bool" value="true"/>
+  <property name="item-icon-size" type="uint" value="4"/>
+  <property name="single-window" type="bool" value="true"/>
+  <property name="hide-category-pane" type="bool" value="false"/>
+  <property name="always-center" type="bool" value="true"/>
+  <property name="close-on-focus-lost" type="bool" value="true"/>
+  <property name="last" type="empty">
+    <property name="window-height" type="int" value="422"/>
+    <property name="window-width" type="int" value="580"/>
+    <property name="pane-position" type="int" value="180"/>
+  </property>
+</channel>

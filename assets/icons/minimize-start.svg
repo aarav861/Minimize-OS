@@ -1,0 +1,18 @@
+<svg xmlns="http://w3.org" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="30" fill="url(#bgGrad)"/>
+  <rect x="7.5" y="7.5" width="113" height="113" rx="28.5" fill="none" stroke="url(#rimGrad)" stroke-width="3"/>
+  <rect x="30" y="42" width="68" height="10" rx="5" fill="#0F172A"/>
+  <rect x="40" y="60" width="48" height="10" rx="5" fill="#0F172A" fill-opacity="0.85"/>
+  <rect x="50" y="78" width="28" height="10" rx="5" fill="#0F172A" fill-opacity="0.70"/>
+</svg>

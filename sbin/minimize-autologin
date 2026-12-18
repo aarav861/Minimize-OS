@@ -1,0 +1,5 @@
+#!/bin/sh
+touch /tmp/splash.stop
+exec </dev/tty1 >/dev/tty1 2>&1
+export TERM=linux
+exec su -l minimize
